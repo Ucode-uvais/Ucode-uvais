@@ -1,0 +1,42 @@
+name: Midnight Express
+
+on:
+  schedule:
+    - cron: "17 2 * * *" # 02:17 UTC, after the last complete day
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/midnight-express.yml"
+      - ".github/midnight/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: midnight-express-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Test calendar and artwork
+        run: node --test .github/midnight/activity.test.mjs
+      - name: Read GitHub contributions and render the ticket and train
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/midnight/update.mjs
+      - name: Publish changed images and daily counts
+        run: |
+          git add -- assets/express/ticket.svg assets/express/ticket-mobile.svg assets/express/train.svg assets/express/train-still.svg assets/express/calendar.md
+          if git diff --cached --quiet; then
+            echo "The Midnight Express is up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh Midnight Express activity"
+          git push origin "HEAD:$GITHUB_REF"

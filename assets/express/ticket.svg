@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" width="840" height="166" viewBox="0 0 840 166">
+<title>Midnight Express · 2026-11-20 to 2026-12-17</title>
+<desc>34 contributions on 5 days with a peak of 11 in one day.</desc>
+<defs>
+ <linearGradient id="blue" x1="0" x2="1" y1="0" y2="0.7"><stop stop-color="#101c40"/><stop offset="1" stop-color="#1d3067"/></linearGradient>
+ <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="100" x2="548"><stop stop-color="#74d1f7"/><stop offset="1" stop-color="#ffe4ab"/></linearGradient>
+ <pattern id="bars" width="23" height="21" patternUnits="userSpaceOnUse"><path d="M0 0h1v21H0zm4 0h2v21H4zm5 0h5v21H9zm7 0h2v21h-2z" fill="#879bca"/></pattern>
+</defs>
+<rect x=".6" y=".6" rx="13" width="838.8" height="164.8" fill="url(#blue)" stroke="#536898" stroke-width="1.2"/>
+<g font-family="Arial, sans-serif" fill="#cee0ff">
+ <text x="28" y="42" font-family="Georgia,serif" font-size="29" fill="#fff1c9">Midnight Express</text>
+ <g text-anchor="end" font-size="12" letter-spacing="1.8" fill="#bbd3ff">
+  <text x="626" y="27">LAST 28 DAYS</text>
+  <text x="626" y="46" letter-spacing="0.6">NOV 20 – DEC 17</text>
+ </g>
+ <path d="M100 73H548" stroke="url(#line)" stroke-width="2"/>
+ <g text-anchor="middle">
+  <circle cx="100" cy="73" r="7" fill="#152552" stroke="#ffdb94"/>
+  <circle cx="100" cy="73" r="3.6" fill="#ffdb94"/>
+  <text x="100" y="117" font-family="Georgia,serif" font-size="34" fill="#fff7dc">34</text>
+  <text x="100" y="143" font-size="16">Contributions</text>
+  <circle cx="324" cy="73" r="7" fill="#152552" stroke="#ffdb94"/>
+  <circle cx="324" cy="73" r="3.6" fill="#ffdb94"/>
+  <text x="324" y="117" font-family="Georgia,serif" font-size="34" fill="#fff7dc">5</text>
+  <text x="324" y="143" font-size="16">Active days</text>
+  <circle cx="548" cy="73" r="7" fill="#152552" stroke="#ffdb94"/>
+  <circle cx="548" cy="73" r="3.6" fill="#ffdb94"/>
+  <text x="548" y="117" font-family="Georgia,serif" font-size="34" fill="#fff7dc">11</text>
+  <text x="548" y="143" font-size="16">Peak in a day</text>
+ </g>
+ 
+ <path d="M655 1H826Q839 1 839 14V152Q839 165 826 165H655Z" fill="#162650"/>
+ <path d="M655 1V165" stroke="#6479a7" stroke-width="1.7" stroke-dasharray="6 5"/>
+ <g transform="translate(702 20)">
+  <path d="M25 2A20 20 0 1 0 47 29Q22 33 25 2Z" fill="#ffe3a6"/>
+  <path d="M44 3V18 M37 10H51 M61 21V31 M56 26H66" stroke="#ffe1a5" stroke-width="2"/>
+  <path d="M5 51L29 39L47 46L62 35L84 51Z" fill="#7e9aca"/>
+  <path d="M8 55H84 M30 59H64" stroke="#8cd6ff"/>
+ </g>
+ <text text-anchor="middle" x="747" y="104" font-size="12" letter-spacing="2">NIGHT PASS</text>
+ <rect x="685" y="118" width="124" height="21" fill="url(#bars)"/>
+</g></svg>
