@@ -46,7 +46,8 @@ When I’m not coding, you’ll probably find me learning something new, explori
 - 📄 [**StreamDocs**](https://github.com/Ucode-uvais/stream_docs) → Real-time Google Docs Clone with Live Collaboration  
 - ✨ [**ThreadSpark**](https://github.com/Ucode-uvais/threadspark) → AI-powered Social Media Content Generator  
 - 🧠 [**MindHaven AI**](https://github.com/Ucode-uvais/mind-haven-ai) → AI-powered mental health support system  
-- 💹 [**Forex Swift**](https://github.com/Ucode-uvais/forex_swift) → Trading tool for Forex  
+- 💹 [**Forex Swift**](https://github.com/Ucode-uvais/forex_swift) → Trading tool for Forex
+- 📔 [**Crezbooks**](https://crezbooks.vercel.app/) → AI-powered Book Companion
 
 ---
 
