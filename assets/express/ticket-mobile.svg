@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" width="400" height="154" viewBox="0 0 400 154">
-<title>Midnight Express · 2026-11-20 to 2026-12-17</title>
-<desc>34 contributions on 5 days with a peak of 11 in one day.</desc>
+<title>Midnight Express · 2026-11-21 to 2026-12-18</title>
+<desc>36 contributions on 6 days with a peak of 11 in one day.</desc>
 <defs>
  <linearGradient id="blue" x1="0" x2="1" y1="0" y2="0.7"><stop stop-color="#101c40"/><stop offset="1" stop-color="#1d3067"/></linearGradient>
  <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="66" x2="334"><stop stop-color="#74d1f7"/><stop offset="1" stop-color="#ffe4ab"/></linearGradient>
@@ -11,17 +11,17 @@
  <text x="16" y="34" font-family="Georgia,serif" font-size="22" fill="#fff1c9">Midnight Express</text>
  <g text-anchor="end" font-size="11" letter-spacing="1" fill="#bbd3ff">
   <text x="383" y="22">LAST 28 DAYS</text>
-  <text x="383" y="39" letter-spacing="0.6">NOV 20 – DEC 17</text>
+  <text x="383" y="39" letter-spacing="0.6">NOV 21 – DEC 18</text>
  </g>
  <path d="M66 69H334" stroke="url(#line)" stroke-width="2"/>
  <g text-anchor="middle">
   <circle cx="66" cy="69" r="7" fill="#152552" stroke="#ffdb94"/>
   <circle cx="66" cy="69" r="3.6" fill="#ffdb94"/>
-  <text x="66" y="107" font-family="Georgia,serif" font-size="30" fill="#fff7dc">34</text>
+  <text x="66" y="107" font-family="Georgia,serif" font-size="30" fill="#fff7dc">36</text>
   <text x="66" y="131" font-size="14">Contributions</text>
   <circle cx="200" cy="69" r="7" fill="#152552" stroke="#ffdb94"/>
   <circle cx="200" cy="69" r="3.6" fill="#ffdb94"/>
-  <text x="200" y="107" font-family="Georgia,serif" font-size="30" fill="#fff7dc">5</text>
+  <text x="200" y="107" font-family="Georgia,serif" font-size="30" fill="#fff7dc">6</text>
   <text x="200" y="131" font-size="14">Active days</text>
   <circle cx="334" cy="69" r="7" fill="#152552" stroke="#ffdb94"/>
   <circle cx="334" cy="69" r="3.6" fill="#ffdb94"/>
